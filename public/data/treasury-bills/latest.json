@@ -6,11 +6,11 @@
     "name": "Central Bank of Nigeria",
     "endpoint": "https://www.cbn.gov.ng/api/GetAllSecuritiesNTB",
     "origin": "network",
-    "fetchedAt": "2026-11-26T01:01:25.476Z",
-    "recordCount": 1829,
-    "contentSha256": "75ada4c94633769341c5688dcccc10cef45cf3feaf26432b828c2d45d375b11d",
+    "fetchedAt": "2026-12-03T18:53:45.227Z",
+    "recordCount": 1832,
+    "contentSha256": "677fb7f5c596463bd8f04b622dddbaf8f2121df36d84585c159ea3420f1ac46f",
     "firstAuctionDate": "2002-01-03",
-    "lastAuctionDate": "2026-11-25"
+    "lastAuctionDate": "2026-12-02"
   },
   "amounts": {
     "unit": "unconfirmed",
@@ -83,87 +83,87 @@
     }
   },
   "summary": {
-    "sourceRecords": 1829,
-    "observations": 1828,
+    "sourceRecords": 1832,
+    "observations": 1831,
     "rejected": 1,
     "recordsByWorstStatus": {
-      "valid": 1605,
+      "valid": 1608,
       "suspicious": 178,
       "invalid": 45
     },
     "byField": {
       "auctionDate": {
-        "valid": 1828,
+        "valid": 1831,
         "suspicious": 0,
         "invalid": 0,
         "notPublished": 0,
         "unparseable": 0
       },
       "tenor": {
-        "valid": 1824,
+        "valid": 1827,
         "suspicious": 4,
         "invalid": 0,
         "notPublished": 0,
         "unparseable": 0
       },
       "maturityDate": {
-        "valid": 1708,
+        "valid": 1711,
         "suspicious": 109,
         "invalid": 11,
         "notPublished": 0,
         "unparseable": 0
       },
       "rate": {
-        "valid": 1826,
+        "valid": 1829,
         "suspicious": 2,
         "invalid": 0,
         "notPublished": 22,
         "unparseable": 0
       },
       "rateLabel": {
-        "valid": 1828,
+        "valid": 1831,
         "suspicious": 0,
         "invalid": 0,
         "notPublished": 0,
         "unparseable": 0
       },
       "trueYield": {
-        "valid": 1811,
+        "valid": 1814,
         "suspicious": 17,
         "invalid": 0,
-        "notPublished": 469,
+        "notPublished": 472,
         "unparseable": 0
       },
       "rangeBid": {
-        "valid": 1814,
+        "valid": 1817,
         "suspicious": 0,
         "invalid": 14,
         "notPublished": 1,
         "unparseable": 11
       },
       "successfulBidRates": {
-        "valid": 1797,
+        "valid": 1800,
         "suspicious": 9,
         "invalid": 22,
         "notPublished": 1,
         "unparseable": 11
       },
       "amtOffered": {
-        "valid": 1821,
+        "valid": 1824,
         "suspicious": 7,
         "invalid": 0,
         "notPublished": 11,
         "unparseable": 0
       },
       "totalSubscription": {
-        "valid": 1770,
+        "valid": 1773,
         "suspicious": 58,
         "invalid": 0,
         "notPublished": 1,
         "unparseable": 0
       },
       "totalSuccessful": {
-        "valid": 1770,
+        "valid": 1773,
         "suspicious": 58,
         "invalid": 0,
         "notPublished": 2,
@@ -175,9 +175,9 @@
         "field": "trueYield",
         "code": "not_published_zero",
         "status": "valid",
-        "records": 469,
+        "records": 472,
         "firstDate": "2007-05-04",
-        "lastDate": "2026-11-25",
+        "lastDate": "2026-12-02",
         "sampleIds": [
           901,
           1883,
@@ -2414,9 +2414,12 @@
     {"id":7909,"raw":{"id":7909,"auctionDate":"November-11-2026","securityType":"NTB","tenor":"364DAY","auctionNo":"11-11-2026 364DAY","auction":"Primary Market","week":"2nd Week","maturityDate":"November-11-2027","totalSubscription":"1079100.7050","totalSuccessful":"672905.7040","rangeBid":"15.0000 - 18.5000","successfulBidRates":"15.0000 - 15.8900","rateDescription":"Issue","rate":"15.8900","trueYield":"0.0000","amtOffered":"600000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"672905.7040"},"auctionDate":"2026-11-11","maturityDate":"2027-11-11","daysToMaturity":365,"tenor":{"rawText":"364DAY","labelDays":364,"group":364},"rate":15.89,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15,"high":18.5},"successfulBidRates":{"low":15,"high":15.89},"amtOffered":600000,"totalSubscription":1079100.705,"totalSuccessful":672905.704,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
     {"id":7913,"raw":{"id":7913,"auctionDate":"November-25-2026","securityType":"NTB","tenor":"91DAY","auctionNo":"25-11-2026 91DAY","auction":"Primary Market","week":"4th Week","maturityDate":"February-25-2027","totalSubscription":"37542.8400","totalSuccessful":"37142.8400","rangeBid":"15.0000 - 16.5000","successfulBidRates":"15.0000 - 16.0000","rateDescription":"Issue","rate":"16.0000","trueYield":"0.0000","amtOffered":"100000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"37142.8400"},"auctionDate":"2026-11-25","maturityDate":"2027-02-25","daysToMaturity":92,"tenor":{"rawText":"91DAY","labelDays":91,"group":91},"rate":16,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15,"high":16.5},"successfulBidRates":{"low":15,"high":16},"amtOffered":100000,"totalSubscription":37542.84,"totalSuccessful":37142.84,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
     {"id":7914,"raw":{"id":7914,"auctionDate":"November-25-2026","securityType":"NTB","tenor":"182 DAY","auctionNo":"25-11-2026 182DAY","auction":"Primary Market","week":"4th Week","maturityDate":"May-27-2027","totalSubscription":"51060.8840","totalSuccessful":"51060.8840","rangeBid":"15.0000 - 16.1400","successfulBidRates":"15.0000 - 16.1400","rateDescription":"Issue","rate":"16.1400","trueYield":"0.0000","amtOffered":"100000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"51060.8840"},"auctionDate":"2026-11-25","maturityDate":"2027-05-27","daysToMaturity":183,"tenor":{"rawText":"182 DAY","labelDays":182,"group":182},"rate":16.14,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15,"high":16.14},"successfulBidRates":{"low":15,"high":16.14},"amtOffered":100000,"totalSubscription":51060.884,"totalSuccessful":51060.884,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
-    {"id":7915,"raw":{"id":7915,"auctionDate":"November-25-2026","securityType":"NTB","tenor":"364","auctionNo":"25-11-2026 364DAY","auction":"Primary Market","week":"4th Week","maturityDate":"November-25-2027","totalSubscription":"794164.7430","totalSuccessful":"625084.6430","rangeBid":"15.0000 - 18.4900","successfulBidRates":"15.0000 - 16.6000","rateDescription":"Issue","rate":"16.6000","trueYield":"0.0000","amtOffered":"400000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"625084.6430"},"auctionDate":"2026-11-25","maturityDate":"2027-11-25","daysToMaturity":365,"tenor":{"rawText":"364","labelDays":364,"group":364},"rate":16.6,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15,"high":18.49},"successfulBidRates":{"low":15,"high":16.6},"amtOffered":400000,"totalSubscription":794164.743,"totalSuccessful":625084.643,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]}
+    {"id":7915,"raw":{"id":7915,"auctionDate":"November-25-2026","securityType":"NTB","tenor":"364","auctionNo":"25-11-2026 364DAY","auction":"Primary Market","week":"4th Week","maturityDate":"November-25-2027","totalSubscription":"794164.7430","totalSuccessful":"625084.6430","rangeBid":"15.0000 - 18.4900","successfulBidRates":"15.0000 - 16.6000","rateDescription":"Issue","rate":"16.6000","trueYield":"0.0000","amtOffered":"400000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"625084.6430"},"auctionDate":"2026-11-25","maturityDate":"2027-11-25","daysToMaturity":365,"tenor":{"rawText":"364","labelDays":364,"group":364},"rate":16.6,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15,"high":18.49},"successfulBidRates":{"low":15,"high":16.6},"amtOffered":400000,"totalSubscription":794164.743,"totalSuccessful":625084.643,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
+    {"id":7918,"raw":{"id":7918,"auctionDate":"December-02-2026","securityType":"NTB","tenor":"91DAY","auctionNo":"02-12-2026 91DAY","auction":"Primary Market","week":"1st Week","maturityDate":"March-04-2027","totalSubscription":"41662.8840","totalSuccessful":"41576.8840","rangeBid":"15.2000 - 17.0000","successfulBidRates":"15.2000 - 16.2900","rateDescription":"Issue","rate":"16.2900","trueYield":"0.0000","amtOffered":"100000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"41576.8840"},"auctionDate":"2026-12-02","maturityDate":"2027-03-04","daysToMaturity":92,"tenor":{"rawText":"91DAY","labelDays":91,"group":91},"rate":16.29,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15.2,"high":17},"successfulBidRates":{"low":15.2,"high":16.29},"amtOffered":100000,"totalSubscription":41662.884,"totalSuccessful":41576.884,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
+    {"id":7919,"raw":{"id":7919,"auctionDate":"December-02-2026","securityType":"NTB","tenor":"182DAY","auctionNo":"02-12-2026 182DAY","auction":"Primary Market","week":"1st Week","maturityDate":"June-03-2027","totalSubscription":"36449.2450","totalSuccessful":"30903.2140","rangeBid":"15.6000 - 18.9000","successfulBidRates":"15.6000 - 16.3500","rateDescription":"Issue","rate":"16.3500","trueYield":"0.0000","amtOffered":"100000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"30903.2140"},"auctionDate":"2026-12-02","maturityDate":"2027-06-03","daysToMaturity":183,"tenor":{"rawText":"182DAY","labelDays":182,"group":182},"rate":16.35,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15.6,"high":18.9},"successfulBidRates":{"low":15.6,"high":16.35},"amtOffered":100000,"totalSubscription":36449.245,"totalSuccessful":30903.214,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]},
+    {"id":7920,"raw":{"id":7920,"auctionDate":"December-02-2026","securityType":"NTB","tenor":"364DAY","auctionNo":"02-12-2026 364DAY","auction":"Primary Market","week":"1st Week","maturityDate":"December-02-2027","totalSubscription":"1481146.8610","totalSuccessful":"1321771.8610","rangeBid":"15.7000 - 20.0000","successfulBidRates":"15.7000 - 16.9900","rateDescription":"Issue","rate":"16.9900","trueYield":"0.0000","amtOffered":"650000.0000","totalAmtRepaid":"0.0000","netType":"Sales","netValue":"1321771.8610"},"auctionDate":"2026-12-02","maturityDate":"2027-12-02","daysToMaturity":365,"tenor":{"rawText":"364DAY","labelDays":364,"group":364},"rate":16.99,"rateLabel":{"raw":"Issue","display":"Issue"},"trueYield":null,"rangeBid":{"low":15.7,"high":20},"successfulBidRates":{"low":15.7,"high":16.99},"amtOffered":650000,"totalSubscription":1481146.861,"totalSuccessful":1321771.861,"amountUnit":"unconfirmed","quality":{"auctionDate":{"status":"valid","presence":"published","reasons":[]},"tenor":{"status":"valid","presence":"published","reasons":[]},"maturityDate":{"status":"valid","presence":"published","reasons":[]},"rate":{"status":"valid","presence":"published","reasons":[]},"rateLabel":{"status":"valid","presence":"published","reasons":[]},"trueYield":{"status":"valid","presence":"not-published","reasons":[{"code":"not_published_zero","message":"CBN wrote 0.0000 for the true yield. Nidex treats this as \"not published\", not as a value of zero.","detail":{"raw":"0.0000"}}]},"rangeBid":{"status":"valid","presence":"published","reasons":[]},"successfulBidRates":{"status":"valid","presence":"published","reasons":[]},"amtOffered":{"status":"valid","presence":"published","reasons":[]},"totalSubscription":{"status":"valid","presence":"published","reasons":[]},"totalSuccessful":{"status":"valid","presence":"published","reasons":[]}},"warnings":[]}
   ],
   "rejected": [
-    {"index":474,"id":3921,"kind":"duplicate_content","message":"Identical to record 3920 in every field except id. The first is kept.","raw":{"id":3921,"auctionDate":"March-17-2021","securityType":"NTB","tenor":"182DAY","auctionNo":"03-17-2021 182DAY","auction":"Primary Market","week":"3rd Week","maturityDate":"September-16-2021","totalSubscription":"10631.9770","totalSuccessful":"5913.1880","rangeBid":"3.0000-9.0000","successfulBidRates":"3.0000-3.5000","rateDescription":"Issue","rate":"3.5000","trueYield":"3.5622","amtOffered":"8385.1960","totalAmtRepaid":"0.0000","netType":"Purchases","netValue":"5913.1880"}}
+    {"index":477,"id":3921,"kind":"duplicate_content","message":"Identical to record 3920 in every field except id. The first is kept.","raw":{"id":3921,"auctionDate":"March-17-2021","securityType":"NTB","tenor":"182DAY","auctionNo":"03-17-2021 182DAY","auction":"Primary Market","week":"3rd Week","maturityDate":"September-16-2021","totalSubscription":"10631.9770","totalSuccessful":"5913.1880","rangeBid":"3.0000-9.0000","successfulBidRates":"3.0000-3.5000","rateDescription":"Issue","rate":"3.5000","trueYield":"3.5622","amtOffered":"8385.1960","totalAmtRepaid":"0.0000","netType":"Purchases","netValue":"5913.1880"}}
   ]
 }
